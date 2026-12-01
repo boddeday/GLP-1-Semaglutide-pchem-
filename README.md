@@ -1,7 +1,7 @@
 # GLP-1-Semaglutide-pchem-
 # Structural and Interaction Comparison of Semaglutide vs. Native GLP-1 at GLP-1R
 
-**Authors:** <Yukthika Boddeda> & <Camber Rohlfs>  
+**Authors:** Yukthika Boddeda & Camber Rohlfs  
 **Course / Lab:** <CHEM 4538/5538>
 
 ---
